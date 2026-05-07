@@ -1,0 +1,345 @@
+State,Forecast_Date,Predicted_Sales,Model_Used
+Alabama,2023-12-10,254533682.79,Prophet
+Alabama,2023-12-17,274514919.45,Prophet
+Alabama,2023-12-24,270492877.0,Prophet
+Alabama,2023-12-31,238698419.49,Prophet
+Alabama,2024-01-07,208163394.33,Prophet
+Alabama,2024-01-14,205856887.21,Prophet
+Alabama,2024-01-21,227807793.29,Prophet
+Alabama,2024-01-28,247530826.57,Prophet
+Arizona,2023-12-10,272475280.81,Prophet
+Arizona,2023-12-17,293932351.99,Prophet
+Arizona,2023-12-24,288476378.92,Prophet
+Arizona,2023-12-31,252726308.88,Prophet
+Arizona,2024-01-07,219655466.6,Prophet
+Arizona,2024-01-14,218878199.98,Prophet
+Arizona,2024-01-21,244769955.92,Prophet
+Arizona,2024-01-28,266930346.52,Prophet
+Arkansas,2023-12-10,136532241.78,Prophet
+Arkansas,2023-12-17,147819898.28,Prophet
+Arkansas,2023-12-24,145409170.95,Prophet
+Arkansas,2023-12-31,127315695.82,Prophet
+Arkansas,2024-01-07,110100706.77,Prophet
+Arkansas,2024-01-14,109020786.48,Prophet
+Arkansas,2024-01-21,121619108.23,Prophet
+Arkansas,2024-01-28,132621642.22,Prophet
+California,2023-12-10,1053930882.18,Prophet
+California,2023-12-17,1131510335.91,Prophet
+California,2023-12-24,1098808494.51,Prophet
+California,2023-12-31,954573452.13,Prophet
+California,2024-01-07,831246757.48,Prophet
+California,2024-01-14,836103422.75,Prophet
+California,2024-01-21,936846384.94,Prophet
+California,2024-01-28,1014305005.52,Prophet
+Colorado,2023-12-10,221787954.39,Prophet
+Colorado,2023-12-17,240388934.71,Prophet
+Colorado,2023-12-24,233688439.18,Prophet
+Colorado,2023-12-31,202111454.57,Prophet
+Colorado,2024-01-07,175001770.23,Prophet
+Colorado,2024-01-14,175765017.41,Prophet
+Colorado,2024-01-21,197071920.26,Prophet
+Colorado,2024-01-28,212784075.49,Prophet
+Connecticut,2023-12-10,113623700.84,Prophet
+Connecticut,2023-12-17,122817630.29,Prophet
+Connecticut,2023-12-24,120531068.27,Prophet
+Connecticut,2023-12-31,105074383.15,Prophet
+Connecticut,2024-01-07,90102920.99,Prophet
+Connecticut,2024-01-14,88478631.7,Prophet
+Connecticut,2024-01-21,98470525.22,Prophet
+Connecticut,2024-01-28,107388579.27,Prophet
+Florida,2023-12-10,894420466.68,Prophet
+Florida,2023-12-17,990041398.83,Prophet
+Florida,2023-12-24,1002223903.12,Prophet
+Florida,2023-12-31,900698944.44,Prophet
+Florida,2024-01-07,787888975.31,Prophet
+Florida,2024-01-14,771960307.83,Prophet
+Florida,2024-01-21,850150284.29,Prophet
+Florida,2024-01-28,928958247.11,Prophet
+Georgia,2023-12-10,469925311.85,Prophet
+Georgia,2023-12-17,507186098.58,Prophet
+Georgia,2023-12-24,502567759.96,Prophet
+Georgia,2023-12-31,447910007.74,Prophet
+Georgia,2024-01-07,394173741.92,Prophet
+Georgia,2024-01-14,389685460.1,Prophet
+Georgia,2024-01-21,428103859.7,Prophet
+Georgia,2024-01-28,462522256.88,Prophet
+Illinois,2023-12-10,401277300.9,Prophet
+Illinois,2023-12-17,436863559.14,Prophet
+Illinois,2023-12-24,428158318.38,Prophet
+Illinois,2023-12-31,371035357.65,Prophet
+Illinois,2024-01-07,317950408.05,Prophet
+Illinois,2024-01-14,315570429.12,Prophet
+Illinois,2024-01-21,354535310.37,Prophet
+Illinois,2024-01-28,386312712.56,Prophet
+Indiana,2023-12-10,279431291.54,Prophet
+Indiana,2023-12-17,303119209.21,Prophet
+Indiana,2023-12-24,297920394.94,Prophet
+Indiana,2023-12-31,260463929.74,Prophet
+Indiana,2024-01-07,225229576.43,Prophet
+Indiana,2024-01-14,223228107.77,Prophet
+Indiana,2024-01-21,248665760.13,Prophet
+Indiana,2024-01-28,269895076.51,Prophet
+Iowa,2023-12-10,134447392.0,XGBoost
+Iowa,2023-12-17,131130672.0,XGBoost
+Iowa,2023-12-24,138512416.0,XGBoost
+Iowa,2023-12-31,157365696.0,XGBoost
+Iowa,2024-01-07,151367120.0,XGBoost
+Iowa,2024-01-14,155481824.0,XGBoost
+Iowa,2024-01-21,153040160.0,XGBoost
+Iowa,2024-01-28,154389696.0,XGBoost
+Kansas,2023-12-10,114109678.28,Prophet
+Kansas,2023-12-17,124175179.64,Prophet
+Kansas,2023-12-24,122285985.82,Prophet
+Kansas,2023-12-31,106404381.97,Prophet
+Kansas,2024-01-07,90785725.7,Prophet
+Kansas,2024-01-14,89084515.87,Prophet
+Kansas,2024-01-21,99746702.3,Prophet
+Kansas,2024-01-28,109595315.04,Prophet
+Kentucky,2023-12-10,215029283.75,Prophet
+Kentucky,2023-12-17,232512695.31,Prophet
+Kentucky,2023-12-24,229329829.53,Prophet
+Kentucky,2023-12-31,201942780.99,Prophet
+Kentucky,2024-01-07,175255204.1,Prophet
+Kentucky,2024-01-14,172638002.97,Prophet
+Kentucky,2024-01-21,190902765.23,Prophet
+Kentucky,2024-01-28,207349563.13,Prophet
+Louisiana,2023-12-10,223480237.74,Prophet
+Louisiana,2023-12-17,240279736.49,Prophet
+Louisiana,2023-12-24,234396681.2,Prophet
+Louisiana,2023-12-31,204189732.92,Prophet
+Louisiana,2024-01-07,177003517.58,Prophet
+Louisiana,2024-01-14,176396422.55,Prophet
+Louisiana,2024-01-21,197008416.98,Prophet
+Louisiana,2024-01-28,214165555.9,Prophet
+Maine,2023-12-10,59423693.42,Prophet
+Maine,2023-12-17,64261060.49,Prophet
+Maine,2023-12-24,62620744.9,Prophet
+Maine,2023-12-31,54523964.17,Prophet
+Maine,2024-01-07,47557296.85,Prophet
+Maine,2024-01-14,47801930.39,Prophet
+Maine,2024-01-21,53334367.03,Prophet
+Maine,2024-01-28,57357966.95,Prophet
+Maryland,2023-12-10,205154400.38,Prophet
+Maryland,2023-12-17,221697857.12,Prophet
+Maryland,2023-12-24,218262784.34,Prophet
+Maryland,2023-12-31,191785433.23,Prophet
+Maryland,2024-01-07,166218829.38,Prophet
+Maryland,2024-01-14,163810910.97,Prophet
+Maryland,2024-01-21,181210657.62,Prophet
+Maryland,2024-01-28,196401114.46,Prophet
+Massachusetts,2023-12-10,233091514.79,Prophet
+Massachusetts,2023-12-17,252452197.08,Prophet
+Massachusetts,2023-12-24,246225529.92,Prophet
+Massachusetts,2023-12-31,212681043.1,Prophet
+Massachusetts,2024-01-07,182431863.62,Prophet
+Massachusetts,2024-01-14,182023082.91,Prophet
+Massachusetts,2024-01-21,205264714.65,Prophet
+Massachusetts,2024-01-28,223639334.59,Prophet
+Michigan,2023-12-10,371687547.63,Prophet
+Michigan,2023-12-17,403177215.69,Prophet
+Michigan,2023-12-24,394583710.08,Prophet
+Michigan,2023-12-31,343767597.26,Prophet
+Michigan,2024-01-07,297799202.95,Prophet
+Michigan,2024-01-14,296680277.5,Prophet
+Michigan,2024-01-21,330448881.04,Prophet
+Michigan,2024-01-28,356354123.82,Prophet
+Minnesota,2023-12-10,200809503.16,Prophet
+Minnesota,2023-12-17,216217791.43,Prophet
+Minnesota,2023-12-24,210231487.76,Prophet
+Minnesota,2023-12-31,182608625.34,Prophet
+Minnesota,2024-01-07,158225863.64,Prophet
+Minnesota,2024-01-14,157845789.22,Prophet
+Minnesota,2024-01-21,176042492.28,Prophet
+Minnesota,2024-01-28,190236052.26,Prophet
+Mississippi,2023-12-10,183192448.0,XGBoost
+Mississippi,2023-12-17,166584432.0,XGBoost
+Mississippi,2023-12-24,151011360.0,XGBoost
+Mississippi,2023-12-31,170901792.0,XGBoost
+Mississippi,2024-01-07,151041200.0,XGBoost
+Mississippi,2024-01-14,147224624.0,XGBoost
+Mississippi,2024-01-21,146616752.0,XGBoost
+Mississippi,2024-01-28,163946512.0,XGBoost
+Missouri,2023-12-10,246511665.9,Prophet
+Missouri,2023-12-17,268251014.88,Prophet
+Missouri,2023-12-24,264738131.58,Prophet
+Missouri,2023-12-31,231693645.97,Prophet
+Missouri,2024-01-07,198921827.5,Prophet
+Missouri,2024-01-14,194866344.36,Prophet
+Missouri,2024-01-21,216320328.44,Prophet
+Missouri,2024-01-28,236127767.08,Prophet
+Nebraska,2023-12-10,82525312.0,XGBoost
+Nebraska,2023-12-17,83321520.0,XGBoost
+Nebraska,2023-12-24,93730552.0,XGBoost
+Nebraska,2023-12-31,102010320.0,XGBoost
+Nebraska,2024-01-07,88044048.0,XGBoost
+Nebraska,2024-01-14,81818960.0,XGBoost
+Nebraska,2024-01-21,79810360.0,XGBoost
+Nebraska,2024-01-28,74839744.0,XGBoost
+Nevada,2023-12-10,139730704.0,XGBoost
+Nevada,2023-12-17,150750512.0,XGBoost
+Nevada,2023-12-24,158750480.0,XGBoost
+Nevada,2023-12-31,165846448.0,XGBoost
+Nevada,2024-01-07,138111264.0,XGBoost
+Nevada,2024-01-14,133402360.0,XGBoost
+Nevada,2024-01-21,133287520.0,XGBoost
+Nevada,2024-01-28,134372864.0,XGBoost
+New Hampshire,2023-12-10,70524333.08,Prophet
+New Hampshire,2023-12-17,76371382.65,Prophet
+New Hampshire,2023-12-24,74740843.61,Prophet
+New Hampshire,2023-12-31,65158735.36,Prophet
+New Hampshire,2024-01-07,56432739.5,Prophet
+New Hampshire,2024-01-14,56225740.88,Prophet
+New Hampshire,2024-01-21,62828294.64,Prophet
+New Hampshire,2024-01-28,68108229.44,Prophet
+New Mexico,2023-12-10,86505912.0,XGBoost
+New Mexico,2023-12-17,98062920.0,XGBoost
+New Mexico,2023-12-24,98148520.0,XGBoost
+New Mexico,2023-12-31,108660288.0,XGBoost
+New Mexico,2024-01-07,99666696.0,XGBoost
+New Mexico,2024-01-14,89323776.0,XGBoost
+New Mexico,2024-01-21,86173544.0,XGBoost
+New Mexico,2024-01-28,87269336.0,XGBoost
+New York,2023-12-10,551037665.5,Prophet
+New York,2023-12-17,592706646.93,Prophet
+New York,2023-12-24,578646574.65,Prophet
+New York,2023-12-31,504518911.8,Prophet
+New York,2024-01-07,436814058.63,Prophet
+New York,2024-01-14,433900260.94,Prophet
+New York,2024-01-21,483225438.55,Prophet
+New York,2024-01-28,523252668.84,Prophet
+North Carolina,2023-12-10,435862127.17,Prophet
+North Carolina,2023-12-17,473944936.09,Prophet
+North Carolina,2023-12-24,469696845.04,Prophet
+North Carolina,2023-12-31,416160901.32,Prophet
+North Carolina,2024-01-07,364619010.37,Prophet
+North Carolina,2024-01-14,361879865.6,Prophet
+North Carolina,2024-01-21,399664176.56,Prophet
+North Carolina,2024-01-28,431082003.96,Prophet
+Ohio,2023-12-10,460924712.91,Prophet
+Ohio,2023-12-17,501812416.36,Prophet
+Ohio,2023-12-24,495006267.84,Prophet
+Ohio,2023-12-31,433531146.6,Prophet
+Ohio,2024-01-07,374593095.05,Prophet
+Ohio,2024-01-14,370785777.55,Prophet
+Ohio,2024-01-21,413369230.04,Prophet
+Ohio,2024-01-28,449590925.88,Prophet
+Oklahoma,2023-12-10,170486160.0,XGBoost
+Oklahoma,2023-12-17,170810192.0,XGBoost
+Oklahoma,2023-12-24,213156432.0,XGBoost
+Oklahoma,2023-12-31,233114176.0,XGBoost
+Oklahoma,2024-01-07,193643216.0,XGBoost
+Oklahoma,2024-01-14,172008944.0,XGBoost
+Oklahoma,2024-01-21,170422992.0,XGBoost
+Oklahoma,2024-01-28,170415360.0,XGBoost
+Oregon,2023-12-10,135427680.0,XGBoost
+Oregon,2023-12-17,141499376.0,XGBoost
+Oregon,2023-12-24,150262272.0,XGBoost
+Oregon,2023-12-31,162248528.0,XGBoost
+Oregon,2024-01-07,151340448.0,XGBoost
+Oregon,2024-01-14,156582912.0,XGBoost
+Oregon,2024-01-21,156134720.0,XGBoost
+Oregon,2024-01-28,153134672.0,XGBoost
+Pennsylvania,2023-12-10,460079017.24,Prophet
+Pennsylvania,2023-12-17,498904046.55,Prophet
+Pennsylvania,2023-12-24,490409133.08,Prophet
+Pennsylvania,2023-12-31,428784167.4,Prophet
+Pennsylvania,2024-01-07,370120409.99,Prophet
+Pennsylvania,2024-01-14,365196248.91,Prophet
+Pennsylvania,2024-01-21,405077769.05,Prophet
+Pennsylvania,2024-01-28,438724461.02,Prophet
+Rhode Island,2023-12-10,33382338.56,Prophet
+Rhode Island,2023-12-17,36404188.4,Prophet
+Rhode Island,2023-12-24,35826063.62,Prophet
+Rhode Island,2023-12-31,31158657.68,Prophet
+Rhode Island,2024-01-07,26692694.09,Prophet
+Rhode Island,2024-01-14,26384485.76,Prophet
+Rhode Island,2024-01-21,29592312.05,Prophet
+Rhode Island,2024-01-28,32328351.07,Prophet
+South Carolina,2023-12-10,238474826.26,Prophet
+South Carolina,2023-12-17,259114470.08,Prophet
+South Carolina,2023-12-24,257392630.82,Prophet
+South Carolina,2023-12-31,228343435.69,Prophet
+South Carolina,2024-01-07,199133024.8,Prophet
+South Carolina,2024-01-14,195880917.62,Prophet
+South Carolina,2024-01-21,215604219.41,Prophet
+South Carolina,2024-01-28,233703710.41,Prophet
+South Dakota,2023-12-10,36677173.3,Prophet
+South Dakota,2023-12-17,39569888.93,Prophet
+South Dakota,2023-12-24,38511060.14,Prophet
+South Dakota,2023-12-31,33486227.74,Prophet
+South Dakota,2024-01-07,29057269.83,Prophet
+South Dakota,2024-01-14,28971814.02,Prophet
+South Dakota,2024-01-21,32229236.59,Prophet
+South Dakota,2024-01-28,34804383.1,Prophet
+Tennessee,2023-12-10,323227148.32,Prophet
+Tennessee,2023-12-17,352105412.21,Prophet
+Tennessee,2023-12-24,348924348.03,Prophet
+Tennessee,2023-12-31,307176905.75,Prophet
+Tennessee,2024-01-07,265312968.83,Prophet
+Tennessee,2024-01-14,260226357.41,Prophet
+Tennessee,2024-01-21,287824094.17,Prophet
+Tennessee,2024-01-28,313362877.49,Prophet
+Texas,2023-12-10,1123444477.69,Prophet
+Texas,2023-12-17,1217630722.96,Prophet
+Texas,2023-12-24,1190798596.02,Prophet
+Texas,2023-12-31,1033930832.39,Prophet
+Texas,2024-01-07,890029359.0,Prophet
+Texas,2024-01-14,883512010.2,Prophet
+Texas,2024-01-21,988404093.45,Prophet
+Texas,2024-01-28,1076949076.09,Prophet
+Utah,2023-12-10,106051689.01,Prophet
+Utah,2023-12-17,115760664.06,Prophet
+Utah,2023-12-24,113487757.01,Prophet
+Utah,2023-12-31,98164803.0,Prophet
+Utah,2024-01-07,83591941.71,Prophet
+Utah,2024-01-14,82226500.5,Prophet
+Utah,2024-01-21,92098403.0,Prophet
+Utah,2024-01-28,100907696.06,Prophet
+Vermont,2023-12-10,27975492.0,XGBoost
+Vermont,2023-12-17,27304290.0,XGBoost
+Vermont,2023-12-24,27652982.0,XGBoost
+Vermont,2023-12-31,28439392.0,XGBoost
+Vermont,2024-01-07,24760222.0,XGBoost
+Vermont,2024-01-14,19692958.0,XGBoost
+Vermont,2024-01-21,18764498.0,XGBoost
+Vermont,2024-01-28,18569426.0,XGBoost
+Virginia,2023-12-10,355194549.97,Prophet
+Virginia,2023-12-17,385418483.43,Prophet
+Virginia,2023-12-24,381328677.99,Prophet
+Virginia,2023-12-31,337131631.71,Prophet
+Virginia,2024-01-07,294134253.04,Prophet
+Virginia,2024-01-14,290715459.61,Prophet
+Virginia,2024-01-21,321135141.31,Prophet
+Virginia,2024-01-28,347830177.45,Prophet
+Washington,2023-12-10,234444580.34,Prophet
+Washington,2023-12-17,254813355.93,Prophet
+Washington,2023-12-24,249862326.52,Prophet
+Washington,2023-12-31,217365212.64,Prophet
+Washington,2024-01-07,187515316.47,Prophet
+Washington,2024-01-14,186908118.77,Prophet
+Washington,2024-01-21,209748644.73,Prophet
+Washington,2024-01-28,227891762.16,Prophet
+West Virginia,2023-12-10,91841238.43,Prophet
+West Virginia,2023-12-17,99639100.03,Prophet
+West Virginia,2023-12-24,98254874.47,Prophet
+West Virginia,2023-12-31,86491929.67,Prophet
+West Virginia,2024-01-07,75405188.4,Prophet
+West Virginia,2024-01-14,74783892.73,Prophet
+West Virginia,2024-01-21,82632622.43,Prophet
+West Virginia,2024-01-28,89051949.66,Prophet
+Wisconsin,2023-12-10,200430981.63,Prophet
+Wisconsin,2023-12-17,217777023.15,Prophet
+Wisconsin,2023-12-24,213109312.36,Prophet
+Wisconsin,2023-12-31,184632971.9,Prophet
+Wisconsin,2024-01-07,158189715.54,Prophet
+Wisconsin,2024-01-14,156615620.24,Prophet
+Wisconsin,2024-01-21,175403028.25,Prophet
+Wisconsin,2024-01-28,191163283.78,Prophet
+Wyoming,2023-12-10,27342529.47,Prophet
+Wyoming,2023-12-17,29467042.26,Prophet
+Wyoming,2023-12-24,28439355.17,Prophet
+Wyoming,2023-12-31,24511585.4,Prophet
+Wyoming,2024-01-07,21308840.21,Prophet
+Wyoming,2024-01-14,21543210.11,Prophet
+Wyoming,2024-01-21,24169011.9,Prophet
+Wyoming,2024-01-28,26012142.91,Prophet
